@@ -22,6 +22,21 @@
             du chantier à la finition impeccable.
           </p>
 
+          <ul class="hero__trust" aria-label="Garanties AK2S Bâtiments" role="list">
+            <li class="hero__trust-item">
+              <i class="ti ti-shield-check" aria-hidden="true"></i>
+              Garantie décennale
+            </li>
+            <li class="hero__trust-item">
+              <i class="ti ti-certificate" aria-hidden="true"></i>
+              Artisan assuré
+            </li>
+            <li class="hero__trust-item">
+              <i class="ti ti-star-filled" aria-hidden="true"></i>
+              4,7 / 5 Google
+            </li>
+          </ul>
+
           <div class="hero__actions">
             <a href="services.html" class="btn btn--primary">
               Découvrir nos services
@@ -151,8 +166,33 @@ const metiers = [
   font-size: 1rem;
   color: rgba(255, 255, 255, 0.72);
   line-height: 1.65;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
   max-width: 460px;
+}
+
+.hero__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 28px;
+}
+
+.hero__trust-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 5px 12px;
+  border-radius: 100px;
+}
+
+.hero__trust-item .ti {
+  font-size: 15px;
+  color: #60A5FA;
 }
 
 .hero__actions {

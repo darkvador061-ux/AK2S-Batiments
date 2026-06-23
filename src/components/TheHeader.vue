@@ -16,6 +16,11 @@
           </li>
         </ul>
 
+        <a href="tel:+33674682986" class="nav__phone">
+          <i class="ti ti-phone" aria-hidden="true"></i>
+          06 74 68 29 86
+        </a>
+
         <a href="contact.html" class="btn btn--primary nav__cta">
           <i class="ti ti-file-text" aria-hidden="true"></i>
           Devis gratuit
@@ -210,6 +215,26 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   align-self: flex-start;
 }
 
+.nav__phone {
+  display: none;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.nav__phone:hover {
+  color: var(--color-primary);
+}
+
+.nav__phone .ti {
+  font-size: 16px;
+  color: var(--color-primary);
+}
+
 .nav__cta {
   display: none;
 }
@@ -218,6 +243,7 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   .nav__links { display: flex; }
   .nav__toggle { display: none; }
   .mobile-menu { display: none !important; }
+  .nav__phone { display: inline-flex; }
   .nav__cta { display: inline-flex; }
 }
 </style>
