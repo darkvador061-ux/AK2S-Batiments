@@ -6,7 +6,7 @@
 
         <!-- Marque & description -->
         <div>
-          <img :src="logo" alt="AK2S Bâtiments" class="footer__logo-img">
+          <img :src="`${base}logo.png`" alt="AK2S Bâtiments" class="footer__logo-img">
           <p class="footer__brand-desc">
             Artisans spécialisés en second œuvre : plâtrerie, carrelage,
             sol souple et peinture. Basés en Haute-Garonne, interventions
@@ -60,7 +60,7 @@
 </template>
 
 <script setup>
-const logo = import.meta.env.BASE_URL + 'logo.png'
+const base = import.meta.env.BASE_URL
 </script>
 
 <style scoped>
