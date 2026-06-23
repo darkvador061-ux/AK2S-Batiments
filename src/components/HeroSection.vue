@@ -1,5 +1,5 @@
 <template>
-  <section class="hero" id="hero" aria-label="Présentation AK2S Bâtiments">
+  <section class="hero" id="hero" aria-label="Présentation AK2S Bâtiments" :style="{ backgroundImage: `url('${base}597993159_1462021458756919_389425364900792864_n.jpg')` }">
     <div class="container">
       <div class="hero__inner">
 
@@ -64,6 +64,8 @@
 </template>
 
 <script setup>
+const base = import.meta.env.BASE_URL
+
 const stats = [
   { number: '+150', label: 'Chantiers réalisés' },
   { number: '4',    label: 'Corps de métier' },
@@ -84,8 +86,6 @@ const metiers = [
   min-height: 90vh;
   display: flex;
   align-items: center;
-  /* TODO: remplacer par un avant/après chantier haute qualité dès que disponible */
-  background-image: url('/597993159_1462021458756919_389425364900792864_n.jpg');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;

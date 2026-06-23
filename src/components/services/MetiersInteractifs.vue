@@ -56,6 +56,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 
+const base = import.meta.env.BASE_URL
 const activeDesktop = ref(null)
 const activeMobile = ref(null)
 const hasFocus = computed(() => activeDesktop.value !== null)
@@ -66,7 +67,7 @@ const metiers = [
     titre: 'Plâtrerie & Isolation',
     icone: 'ti-layers',
     badge: 'Normes DTU 25',
-    photo: '/184658743_1143502896123808_6999664684779800948_n.jpg',
+    photo: base + '/184658743_1143502896123808_6999664684779800948_n.jpg',
     details: [
       'Création de cloisons (BA13, carreaux de plâtre)',
       'Faux-plafonds isolants et décoratifs',
@@ -79,7 +80,7 @@ const metiers = [
     titre: 'Peinture & Décoration',
     icone: 'ti-brush',
     badge: 'Normes NF P 74-201',
-    photo: '/488648985_2073917413082347_7560691523779605854_n.jpg',
+    photo: base + '/488648985_2073917413082347_7560691523779605854_n.jpg',
     details: [
       'Peinture intérieure (mat, satiné, velours)',
       'Murs d\'accent et couleurs personnalisées',
@@ -92,7 +93,7 @@ const metiers = [
     titre: 'Revêtements de Sols & Murs',
     icone: 'ti-grid-pattern',
     badge: 'DTU 52 / DTU 53',
-    photo: '/481204017_1217383993220668_5356815404539593045_n.jpg',
+    photo: base + '/481204017_1217383993220668_5356815404539593045_n.jpg',
     details: [
       'Carrelage (grès cérame, faïence, marbre)',
       'Parquet (flottant, collé, stratifié)',

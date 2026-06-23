@@ -56,8 +56,9 @@
 <script setup>
 import { ref } from 'vue'
 
-const avant  = '/avant.jpg'
-const apres  = '/apres.jpg'
+const base = import.meta.env.BASE_URL
+const avant  = base + '/avant.jpg'
+const apres  = base + '/apres.jpg'
 
 const wrap    = ref(null)
 const pct     = ref(50)

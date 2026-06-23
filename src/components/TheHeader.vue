@@ -4,7 +4,7 @@
       <nav class="nav" aria-label="Navigation principale">
 
         <a href="/" class="nav__logo" aria-label="AK2S Bâtiments — retour accueil">
-          <img src="/logo.png" alt="AK2S Bâtiments" class="nav__logo-img">
+          <img :src="logo" alt="AK2S Bâtiments" class="nav__logo-img">
         </a>
 
         <ul class="nav__links" role="list">
@@ -64,6 +64,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
 
+const logo = import.meta.env.BASE_URL + 'logo.png'
 const isScrolled = ref(false)
 const menuOpen = ref(false)
 
