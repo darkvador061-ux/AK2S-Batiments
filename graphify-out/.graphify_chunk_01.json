@@ -1,0 +1,295 @@
+{
+  "nodes": [
+    {
+      "id": "index_page",
+      "label": "AK2S Bâtiments — Homepage",
+      "type": "page",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "AK2S Bâtiments — L'art de la finition et de la rénovation",
+        "lang": "fr",
+        "description": "AK2S Bâtiments — Plâtrerie, carrelage, sol souple et peinture en Haute-Garonne. Artisans qualifiés à L'Isle-en-Dodon.",
+        "vue_mount": "#app",
+        "entry_script": "/src/main.js"
+      }
+    },
+    {
+      "id": "contact_page",
+      "label": "Contact / Devis — AK2S Bâtiments",
+      "type": "page",
+      "source_file": "contact.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "Devis Gratuit — AK2S Bâtiments",
+        "lang": "fr",
+        "description": "Demandez un devis gratuit à AK2S Bâtiments — Plâtrerie, peinture, carrelage en Haute-Garonne. Réponse sous 48h.",
+        "vue_mount": "#app",
+        "entry_script": "/src/contact-main.js"
+      }
+    },
+    {
+      "id": "services_page",
+      "label": "Services — AK2S Bâtiments",
+      "type": "page",
+      "source_file": "services.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "Nos Services — AK2S Bâtiments",
+        "lang": "fr",
+        "description": "Plâtrerie, peinture, carrelage et revêtements de sols en Haute-Garonne — AK2S Bâtiments, artisans qualifiés à L'Isle-en-Dodon.",
+        "vue_mount": "#app",
+        "entry_script": "/src/services-main.js"
+      }
+    },
+    {
+      "id": "main_js",
+      "label": "main.js — Homepage Vue Entry",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "contact_main_js",
+      "label": "contact-main.js — Contact Vue Entry",
+      "type": "technology",
+      "source_file": "contact.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/contact-main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "services_main_js",
+      "label": "services-main.js — Services Vue Entry",
+      "type": "technology",
+      "source_file": "services.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/services-main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "google_fonts_plus_jakarta_sans",
+      "label": "Google Fonts — Plus Jakarta Sans",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "provider": "Google Fonts",
+        "family": "Plus Jakarta Sans",
+        "weights": "400,500,600,700,800",
+        "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      }
+    },
+    {
+      "id": "tabler_icons_cdn",
+      "label": "Tabler Icons — CDN Webfont",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "provider": "jsDelivr CDN",
+        "package": "@tabler/icons-webfont",
+        "version": "latest",
+        "url": "https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+      }
+    },
+    {
+      "id": "favicon_svg",
+      "label": "favicon.svg — Site Icon",
+      "type": "entity",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/favicon.svg",
+        "type": "image/svg+xml"
+      }
+    },
+    {
+      "id": "vue_app_mount",
+      "label": "Vue App Mount Point (#app)",
+      "type": "component",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "selector": "#app",
+        "pattern": "shared across all pages"
+      }
+    },
+    {
+      "id": "ak2s_batiments",
+      "label": "AK2S Bâtiments",
+      "type": "entity",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "type": "construction company",
+        "location": "L'Isle-en-Dodon, Haute-Garonne",
+        "services": ["plâtrerie", "carrelage", "sol souple", "peinture"],
+        "quote_response_time": "48h"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "index_page",
+      "target": "main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "script[type=module]" }
+    },
+    {
+      "source": "contact_page",
+      "target": "contact_main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "script[type=module]" }
+    },
+    {
+      "source": "services_page",
+      "target": "services_main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "script[type=module]" }
+    },
+    {
+      "source": "index_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "contact_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "services_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "index_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "contact_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "services_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=stylesheet]" }
+    },
+    {
+      "source": "index_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=icon]" }
+    },
+    {
+      "source": "contact_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=icon]" }
+    },
+    {
+      "source": "services_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "via": "link[rel=icon]" }
+    },
+    {
+      "source": "index_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "contact_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "services_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "index_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "context": "homepage" }
+    },
+    {
+      "source": "contact_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "context": "devis gratuit, réponse 48h" }
+    },
+    {
+      "source": "services_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": { "context": "services listing" }
+    },
+    {
+      "source": "main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": { "mounts_into": "#app" }
+    },
+    {
+      "source": "contact_main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": { "mounts_into": "#app" }
+    },
+    {
+      "source": "services_main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": { "mounts_into": "#app" }
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

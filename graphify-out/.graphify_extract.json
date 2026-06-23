@@ -1,0 +1,2074 @@
+{
+  "nodes": [
+    {
+      "id": "package",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_private",
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_dev",
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_build",
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_scripts_preview",
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_dependencies_vue",
+      "label": "vue",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_devdependencies_vitejs_plugin_vue",
+      "label": "@vitejs/plugin-vue",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast"
+    },
+    {
+      "id": "package_devdependencies_vite",
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "public_send",
+      "label": "send.php",
+      "file_type": "code",
+      "source_file": "public/send.php",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_app",
+      "label": "App.vue",
+      "file_type": "code",
+      "source_file": "src/App.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_contactapp",
+      "label": "ContactApp.vue",
+      "file_type": "code",
+      "source_file": "src/ContactApp.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_servicesapp",
+      "label": "ServicesApp.vue",
+      "file_type": "code",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_ctaband",
+      "label": "CtaBand.vue",
+      "file_type": "code",
+      "source_file": "src/components/CtaBand.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_expertisesection",
+      "label": "ExpertiseSection.vue",
+      "file_type": "code",
+      "source_file": "src/components/ExpertiseSection.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_galeriesection",
+      "label": "GalerieSection.vue",
+      "file_type": "code",
+      "source_file": "src/components/GalerieSection.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_herosection",
+      "label": "HeroSection.vue",
+      "file_type": "code",
+      "source_file": "src/components/HeroSection.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_servicessection",
+      "label": "ServicesSection.vue",
+      "file_type": "code",
+      "source_file": "src/components/ServicesSection.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_thefooter",
+      "label": "TheFooter.vue",
+      "file_type": "code",
+      "source_file": "src/components/TheFooter.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_theheader",
+      "label": "TheHeader.vue",
+      "file_type": "code",
+      "source_file": "src/components/TheHeader.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "contact_contactform",
+      "label": "ContactForm.vue",
+      "file_type": "code",
+      "source_file": "src/components/contact/ContactForm.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "contact_contactinfo",
+      "label": "ContactInfo.vue",
+      "file_type": "code",
+      "source_file": "src/components/contact/ContactInfo.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_beforeafterslider",
+      "label": "BeforeAfterSlider.vue",
+      "file_type": "code",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_beforeafterslider_updatepct",
+      "label": "updatePct()",
+      "file_type": "code",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L68",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_beforeafterslider_startdrag",
+      "label": "startDrag()",
+      "file_type": "code",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L73",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_beforeafterslider_ondrag",
+      "label": "onDrag()",
+      "file_type": "code",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L79",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_metiersinteractifs",
+      "label": "MetiersInteractifs.vue",
+      "file_type": "code",
+      "source_file": "src/components/services/MetiersInteractifs.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_processtimeline",
+      "label": "ProcessTimeline.vue",
+      "file_type": "code",
+      "source_file": "src/components/services/ProcessTimeline.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_servicesctaband",
+      "label": "ServicesCtaBand.vue",
+      "file_type": "code",
+      "source_file": "src/components/services/ServicesCtaBand.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "services_serviceshero",
+      "label": "ServicesHero.vue",
+      "file_type": "code",
+      "source_file": "src/components/services/ServicesHero.vue",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_contact_main",
+      "label": "contact-main.js",
+      "file_type": "code",
+      "source_file": "src/contact-main.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "data_galerie",
+      "label": "galerie.js",
+      "file_type": "code",
+      "source_file": "src/data/galerie.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "data_galerie_galerie",
+      "label": "galerie",
+      "file_type": "code",
+      "source_file": "src/data/galerie.js",
+      "source_location": "L6",
+      "_origin": "ast"
+    },
+    {
+      "id": "data_services",
+      "label": "services.js",
+      "file_type": "code",
+      "source_file": "src/data/services.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "data_services_services",
+      "label": "services",
+      "file_type": "code",
+      "source_file": "src/data/services.js",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_main",
+      "label": "main.js",
+      "file_type": "code",
+      "source_file": "src/main.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_services_main",
+      "label": "services-main.js",
+      "file_type": "code",
+      "source_file": "src/services-main.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "vite_config",
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "vite.config.js",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "vite_config_dirname",
+      "label": "__dirname",
+      "file_type": "code",
+      "source_file": "vite.config.js",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "label": "Interior Building Photo - Mezzanine Level with Restroom Signage",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_mezzanine",
+      "label": "Mezzanine Level / Upper Floor",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_restrooms",
+      "label": "Restroom Signage (Hommes / Femmes)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_railing",
+      "label": "Black Metal Safety Railing",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_ceiling",
+      "label": "Dark Suspended Ceiling with Skylight Panel",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_column",
+      "label": "Structural Black Column",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_lower_floor",
+      "label": "Lower Floor / Ground Level Area",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_184658743_1143502896123808_6999664684779800948_n_construction_context",
+      "label": "Commercial Interior Fit-Out or Renovation Context",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_main",
+      "label": "Office Space with Carpet Tile Flooring",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_carpet_tile_flooring",
+      "label": "Carpet Tile Flooring Installation",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_office_interior",
+      "label": "Empty Office Interior",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_hvac_units",
+      "label": "HVAC Fan Coil Units",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_roller_blinds",
+      "label": "Roller Blinds Window Treatment",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_33962112_415788282228610_3545692981149302784_n_suspended_ceiling",
+      "label": "Suspended Ceiling with Recessed Lighting",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_main",
+      "label": "Office Interior Renovation – Open Space with Glazed Partitions",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_space_type",
+      "label": "Open-Plan Office Space",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_flooring",
+      "label": "Vinyl / LVT Wood-Effect Flooring",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_ceiling",
+      "label": "Suspended Drop Ceiling with Recessed Lighting",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_partitions",
+      "label": "Black-Frame Glazed Partition Walls",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_doors",
+      "label": "Interior Office Doors (Grey and Wood-Tone)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_safety_tape",
+      "label": "Red-and-White Safety Barrier Tape",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_475289316_2019759331831489_3760699352066692818_n_construction_status",
+      "label": "Work-in-Progress / Fit-Out Phase",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_main",
+      "label": "Finished Bathroom Interior - Attic Renovation",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_room_type",
+      "label": "Bathroom (Salle de Bain)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_vanity",
+      "label": "Double Sink Vanity Unit - Black Cabinet",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_bathtub",
+      "label": "Freestanding Clawfoot Bathtub - White with Black/Chrome Feet",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_tiling",
+      "label": "Marble-Effect Porcelain Tiles - Floor and Half-Wall",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_mirror",
+      "label": "Large Rectangular Black-Framed Mirror with Sconce Lights",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_ceiling",
+      "label": "Sloped Attic Ceiling with Recessed Spotlights",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_towel_radiator",
+      "label": "Chrome Towel Radiator Rail",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_toilet_area",
+      "label": "Separate WC Alcove with Toilet and Bidet",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_481204017_1217383993220668_5356815404539593045_n_style",
+      "label": "Interior Design Style - Black and White Marble Classic",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_main",
+      "label": "Herringbone Parquet Flooring in Empty Room",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_herringbone_parquet",
+      "label": "Herringbone Parquet Wood Flooring",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_interior_room",
+      "label": "Empty Interior Room with White Walls",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_chandelier",
+      "label": "Wall-mounted Chandelier Light Fixtures",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_arched_doorway",
+      "label": "Arched Doorway Passage",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488601751_2073912036416218_6625641369049656661_n_tall_windows",
+      "label": "Tall French Windows with Natural Light",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_main",
+      "label": "Interior Design Room - Lime Green Walls with White Sofa",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_room",
+      "label": "Minimalist Living Room",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_walls",
+      "label": "Lime Green Painted Walls",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_sofa",
+      "label": "White Leather Sofa",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_window",
+      "label": "Large Floor-to-Ceiling Window",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_frames",
+      "label": "Four White Canvas Wall Frames (2x2 Grid)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_488648985_2073917413082347_7560691523779605854_n_floor",
+      "label": "Glossy White Reflective Floor",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_main",
+      "label": "AK2S Company Vehicle Fleet Photo at Toulouse Sunset",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_fleet",
+      "label": "AK2S Vehicle Fleet",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_ford_transit",
+      "label": "Ford Transit Large Van",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_ford_custom_vans",
+      "label": "Ford Transit Custom Vans",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_renault_van",
+      "label": "Renault Van",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_toulouse_location",
+      "label": "Toulouse City Location - Garonne River",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_hopital_grave",
+      "label": "Hopital de la Grave Dome - Toulouse Landmark",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_pont_neuf",
+      "label": "Pont Neuf Bridge Toulouse",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_sunset",
+      "label": "Dramatic Sunset Sky",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_597993159_1462021458756919_389425364900792864_n_aks_branding",
+      "label": "AKS Brand Logo on Vehicles",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_favicon_svg",
+      "label": "AK2S Favicon SVG",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_favicon_lightning_bolt_shape",
+      "label": "Lightning Bolt / Thunderbolt Icon Shape",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_favicon_purple_color_scheme",
+      "label": "Purple Brand Color Scheme (#863bff / #7e14ff)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_favicon_blue_accent",
+      "label": "Sky Blue Accent Color (#47bfff)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_favicon_glow_effects",
+      "label": "Gaussian Blur Glow / Inner Light Effects",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_main",
+      "label": "AK2S Bâtiments Hero Background Image",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": "www.ak2sbatiments.fr",
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_company",
+      "label": "AK2S Bâtiments",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": "www.ak2sbatiments.fr",
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_service_platrerie",
+      "label": "Plâtrerie (Plastering Service)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_service_carrelage",
+      "label": "Carrelage (Tiling Service)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_service_sol_souple",
+      "label": "Sol Souple (Flexible Flooring Service)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_service_peinture",
+      "label": "Peinture (Painting Service)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_visual_workers",
+      "label": "Construction Workers Installing Tiles",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_hero_bg_visual_interior",
+      "label": "Modern Interior Construction Scene",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_svg_iconset",
+      "label": "SVG Icon Sprite Sheet",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_bluesky_icon",
+      "label": "Bluesky Social Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#bluesky-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_discord_icon",
+      "label": "Discord Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#discord-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_documentation_icon",
+      "label": "Documentation Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#documentation-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_github_icon",
+      "label": "GitHub Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#github-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_social_icon",
+      "label": "Social/User Profile Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#social-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_icons_x_icon",
+      "label": "X (Twitter) Icon",
+      "file_type": "image",
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+      "source_location": "symbol#x-icon",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_page",
+      "label": "AK2S Bâtiments — Homepage",
+      "type": "page",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "AK2S Bâtiments — L'art de la finition et de la rénovation",
+        "lang": "fr",
+        "description": "AK2S Bâtiments — Plâtrerie, carrelage, sol souple et peinture en Haute-Garonne. Artisans qualifiés à L'Isle-en-Dodon.",
+        "vue_mount": "#app",
+        "entry_script": "/src/main.js"
+      }
+    },
+    {
+      "id": "contact_page",
+      "label": "Contact / Devis — AK2S Bâtiments",
+      "type": "page",
+      "source_file": "contact.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "Devis Gratuit — AK2S Bâtiments",
+        "lang": "fr",
+        "description": "Demandez un devis gratuit à AK2S Bâtiments — Plâtrerie, peinture, carrelage en Haute-Garonne. Réponse sous 48h.",
+        "vue_mount": "#app",
+        "entry_script": "/src/contact-main.js"
+      }
+    },
+    {
+      "id": "services_page",
+      "label": "Services — AK2S Bâtiments",
+      "type": "page",
+      "source_file": "services.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "title": "Nos Services — AK2S Bâtiments",
+        "lang": "fr",
+        "description": "Plâtrerie, peinture, carrelage et revêtements de sols en Haute-Garonne — AK2S Bâtiments, artisans qualifiés à L'Isle-en-Dodon.",
+        "vue_mount": "#app",
+        "entry_script": "/src/services-main.js"
+      }
+    },
+    {
+      "id": "main_js",
+      "label": "main.js — Homepage Vue Entry",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "contact_main_js",
+      "label": "contact-main.js — Contact Vue Entry",
+      "type": "technology",
+      "source_file": "contact.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/contact-main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "services_main_js",
+      "label": "services-main.js — Services Vue Entry",
+      "type": "technology",
+      "source_file": "services.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/src/services-main.js",
+        "framework": "Vue 3",
+        "type": "module"
+      }
+    },
+    {
+      "id": "google_fonts_plus_jakarta_sans",
+      "label": "Google Fonts — Plus Jakarta Sans",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "provider": "Google Fonts",
+        "family": "Plus Jakarta Sans",
+        "weights": "400,500,600,700,800",
+        "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      }
+    },
+    {
+      "id": "tabler_icons_cdn",
+      "label": "Tabler Icons — CDN Webfont",
+      "type": "technology",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "provider": "jsDelivr CDN",
+        "package": "@tabler/icons-webfont",
+        "version": "latest",
+        "url": "https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+      }
+    },
+    {
+      "id": "favicon_svg",
+      "label": "favicon.svg — Site Icon",
+      "type": "entity",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "path": "/favicon.svg",
+        "type": "image/svg+xml"
+      }
+    },
+    {
+      "id": "vue_app_mount",
+      "label": "Vue App Mount Point (#app)",
+      "type": "component",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "selector": "#app",
+        "pattern": "shared across all pages"
+      }
+    },
+    {
+      "id": "ak2s_batiments",
+      "label": "AK2S Bâtiments",
+      "type": "entity",
+      "source_file": "index.html",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "type": "construction company",
+        "location": "L'Isle-en-Dodon, Haute-Garonne",
+        "services": [
+          "plâtrerie",
+          "carrelage",
+          "sol souple",
+          "peinture"
+        ],
+        "quote_response_time": "48h"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "package",
+      "target": "package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_private",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "package_scripts",
+      "target": "package_scripts_preview",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "package_dependencies",
+      "target": "package_dependencies_vue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "package_dependencies_vue",
+      "target": "vue",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "package",
+      "target": "package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vitejs_plugin_vue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "package_devdependencies_vitejs_plugin_vue",
+      "target": "vitejs_plugin_vue",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "package_devdependencies_vite",
+      "target": "vite",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "src_app",
+      "target": "components_herosection",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.vue",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "components_expertisesection",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.vue",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "components_servicessection",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.vue",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "components_galeriesection",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.vue",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "components_ctaband",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.vue",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_contactapp",
+      "target": "components_thefooter",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ContactApp.vue",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "src_contactapp",
+      "target": "contact_contactinfo",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ContactApp.vue",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_servicesapp",
+      "target": "components_thefooter",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_servicesapp",
+      "target": "services_serviceshero",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_servicesapp",
+      "target": "services_metiersinteractifs",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_servicesapp",
+      "target": "services_beforeafterslider",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_servicesapp",
+      "target": "services_processtimeline",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/ServicesApp.vue",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "services_beforeafterslider",
+      "target": "services_beforeafterslider_updatepct",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "services_beforeafterslider",
+      "target": "services_beforeafterslider_startdrag",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "services_beforeafterslider",
+      "target": "services_beforeafterslider_ondrag",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "services_beforeafterslider_startdrag",
+      "target": "services_beforeafterslider_updatepct",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "services_beforeafterslider_ondrag",
+      "target": "services_beforeafterslider_updatepct",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/BeforeAfterSlider.vue",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "src_contact_main",
+      "target": "vue",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/contact-main.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_contact_main",
+      "target": "src_contactapp",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/contact-main.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_contact_main",
+      "target": "c_users_eleonore_desktop_claude_ak2s_src_styles_main_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/contact-main.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "data_galerie",
+      "target": "data_galerie_galerie",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/galerie.js",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "data_services",
+      "target": "data_services_services",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/services.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "vue",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "src_app",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "c_users_eleonore_desktop_claude_ak2s_src_styles_main_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_services_main",
+      "target": "vue",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/services-main.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_services_main",
+      "target": "src_servicesapp",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/services-main.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_services_main",
+      "target": "c_users_eleonore_desktop_claude_ak2s_src_styles_main_css",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/services-main.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "vite",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.js",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "plugin_vue",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.js",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "node_url",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.js",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "vite_config",
+      "target": "vite_config_dirname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vite.config.js",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_mezzanine",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_restrooms",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_railing",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_ceiling",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_column",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_lower_floor",
+      "relation": "depicts",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_main",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_construction_context",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 0.8
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_mezzanine",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_lower_floor",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_mezzanine",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_restrooms",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 0.95
+    },
+    {
+      "source": "public_184658743_1143502896123808_6999664684779800948_n_railing",
+      "target": "public_184658743_1143502896123808_6999664684779800948_n_mezzanine",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "index_page",
+      "target": "main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "script[type=module]"
+      }
+    },
+    {
+      "source": "contact_page",
+      "target": "contact_main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "script[type=module]"
+      }
+    },
+    {
+      "source": "services_page",
+      "target": "services_main_js",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "script[type=module]"
+      }
+    },
+    {
+      "source": "index_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "contact_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "services_page",
+      "target": "google_fonts_plus_jakarta_sans",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "index_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "contact_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "services_page",
+      "target": "tabler_icons_cdn",
+      "relation": "LOADS",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=stylesheet]"
+      }
+    },
+    {
+      "source": "index_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=icon]"
+      }
+    },
+    {
+      "source": "contact_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=icon]"
+      }
+    },
+    {
+      "source": "services_page",
+      "target": "favicon_svg",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "via": "link[rel=icon]"
+      }
+    },
+    {
+      "source": "index_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "contact_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "services_page",
+      "target": "vue_app_mount",
+      "relation": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "properties": {}
+    },
+    {
+      "source": "index_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "context": "homepage"
+      }
+    },
+    {
+      "source": "contact_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "context": "devis gratuit, réponse 48h"
+      }
+    },
+    {
+      "source": "services_page",
+      "target": "ak2s_batiments",
+      "relation": "REFERENCES",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "context": "services listing"
+      }
+    },
+    {
+      "source": "main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "mounts_into": "#app"
+      }
+    },
+    {
+      "source": "contact_main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "mounts_into": "#app"
+      }
+    },
+    {
+      "source": "services_main_js",
+      "target": "vue_app_mount",
+      "relation": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "properties": {
+        "mounts_into": "#app"
+      }
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

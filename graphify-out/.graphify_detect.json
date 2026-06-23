@@ -1,0 +1,71 @@
+﻿{
+    "files":  {
+                  "code":  [
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\.claude\\launch.json",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\.claude\\settings.local.json",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\package.json",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\send.php",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\App.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\ContactApp.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\ServicesApp.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\CtaBand.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\ExpertiseSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\GalerieSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\HeroSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\ServicesSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\TestimonialsSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\TheFooter.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\TheHeader.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\ZoneInterventionSection.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\contact\\ContactForm.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\contact\\ContactInfo.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\services\\BeforeAfterSlider.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\services\\MetiersInteractifs.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\services\\ProcessTimeline.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\services\\ServicesCtaBand.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\components\\services\\ServicesHero.vue",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\contact-main.js",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\data\\galerie.js",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\data\\services.js",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\main.js",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\src\\services-main.js",
+                               "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\vite.config.js"
+                           ],
+                  "document":  [
+                                   "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\contact.html",
+                                   "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\index.html",
+                                   "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\services.html"
+                               ],
+                  "paper":  [
+
+                            ],
+                  "image":  [
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\184658743_1143502896123808_6999664684779800948_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\33962112_415788282228610_3545692981149302784_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\475289316_2019759331831489_3760699352066692818_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\481204017_1217383993220668_5356815404539593045_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488601751_2073912036416218_6625641369049656661_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\488648985_2073917413082347_7560691523779605854_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\597993159_1462021458756919_389425364900792864_n.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\apres.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\avant.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\favicon.svg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\hero-bg.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\icons.svg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\logo.jpg",
+                                "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S\\public\\logo.png"
+                            ],
+                  "video":  [
+
+                            ]
+              },
+    "total_files":  46,
+    "total_words":  59952,
+    "needs_graph":  true,
+    "warning":  null,
+    "skipped_sensitive":  [
+
+                          ],
+    "graphifyignore_patterns":  0,
+    "scan_root":  "C:\\Users\\ELEONORE\\Desktop\\Claude\\AK2S"
+}
